@@ -50,6 +50,7 @@ final class RTD_Plugin {
 		RTD_Shortcodes::init();
 		RTD_Floating::init();
 		RTD_Form::init();
+		RTD_Review_Notice::init();
 		RTD_Admin::init();
 		RTD_Block::init();
 		RTD_Elementor::init();

@@ -3,7 +3,7 @@
  * Plugin Name: Client Testimonials – Customer Reviews & Ratings, Testimonial Slider, Video Testimonials
  * Plugin URI:  https://wordpress.org/plugins/rtd-client-testimonial/
  * Description: Collect customer reviews and testimonials, display average ratings, and showcase feedback anywhere on your website.
- * Version:     2.0.0
+ * Version:     2.0.1
  * Author:      Zihadul Islam
  * Author URI:  https://profiles.wordpress.org/rootdesign/
  * License:     GPL-2.0-or-later
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Prevent direct browsing.
 }
 
-define( 'RTD_VERSION', '2.0.0' );
+define( 'RTD_VERSION', '2.0.1' );
 define( 'RTD_TEMPLATES_VERSION', '1' );
 define( 'RTD_FILE', __FILE__ );
 define( 'RTD_DIR', plugin_dir_path( __FILE__ ) );
@@ -38,6 +38,7 @@ require_once RTD_DIR . 'includes/class-rtd-renderer.php';
 require_once RTD_DIR . 'includes/class-rtd-shortcodes.php';
 require_once RTD_DIR . 'includes/class-rtd-floating.php';
 require_once RTD_DIR . 'includes/class-rtd-form.php';
+require_once RTD_DIR . 'includes/class-rtd-review-notice.php';
 require_once RTD_DIR . 'includes/class-rtd-admin.php';
 require_once RTD_DIR . 'includes/class-rtd-block.php';
 require_once RTD_DIR . 'includes/class-rtd-elementor.php';

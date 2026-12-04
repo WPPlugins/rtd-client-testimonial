@@ -6,7 +6,7 @@ Tags: Client Testimonial, client reviews, video testimonials, star rating, eleme
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.0
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -272,6 +272,9 @@ No. Front-end assets are loaded only when a testimonial shortcode, block or Elem
 
 == Changelog ==
 
+= 2.0.1 =
+* New: a dismissible review request notice on every admin screen for administrators. It stays visible until the user rates, dismisses, or snoozes it. "Rate it now" and "I already rated it" hide it permanently; "Maybe later" snoozes it for 7 days.
+
 = 2.0.0 =
 * New: six default templates created in the database on activation and on updates that add new ones.
 * New: **Testimonials → Templates** screen with layout preview, editable display settings, duplicate action and one-click shortcode copy.
@@ -321,6 +324,9 @@ No. Front-end assets are loaded only when a testimonial shortcode, block or Elem
 * Initial release.
 
 == Upgrade Notice ==
+
+= 2.0.1 =
+Adds a dismissible review request notice on every admin screen for administrators. No functional changes.
 
 = 2.0.0 =
 Version reset for the native meta box release: CMB2 has been removed, the testimonial and template editors now use native WordPress meta boxes, and the text domain matches the plugin slug (`rtd-client-testimonial`). This release also bundles everything added since 1.0.0, including database-backed templates, the templates screen, the front-end review form, the floating average-rating badge, inline video playback and full translation coverage. Existing shortcodes, settings and testimonials keep working; no data migration is needed.
