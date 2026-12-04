@@ -1,0 +1,1705 @@
+# Copyright (C) 2026 Zihadul Islam
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Client Testimonial – Reviews & Ratings 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/rtd-client-testimonial\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-02T18:34:22+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: rtd-client-testimonial\n"
+
+#. Plugin Name of the plugin
+#: rtd-testimonial.php
+msgid "Client Testimonial – Reviews & Ratings"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: rtd-testimonial.php
+msgid "https://wordpress.org/plugins/rtd-client-testimonial/"
+msgstr ""
+
+#. Description of the plugin
+#: rtd-testimonial.php
+msgid "Collect customer reviews and testimonials, display average ratings, and showcase feedback anywhere on your website."
+msgstr ""
+
+#. Author of the plugin
+#: rtd-testimonial.php
+msgid "Zihadul Islam"
+msgstr ""
+
+#. Author URI of the plugin
+#: rtd-testimonial.php
+msgid "https://profiles.wordpress.org/rootdesign/"
+msgstr ""
+
+#: includes/class-rtd-admin.php:42
+msgid "View testimonial"
+msgstr ""
+
+#: includes/class-rtd-admin.php:47
+#: includes/class-rtd-admin.php:50
+#: includes/class-rtd-admin.php:51
+msgid "Testimonial updated."
+msgstr ""
+
+#: includes/class-rtd-admin.php:48
+#: includes/class-rtd-templates.php:783
+msgid "Custom field updated."
+msgstr ""
+
+#: includes/class-rtd-admin.php:49
+#: includes/class-rtd-templates.php:784
+msgid "Custom field deleted."
+msgstr ""
+
+#: includes/class-rtd-admin.php:51
+msgid "Testimonial restored from revision."
+msgstr ""
+
+#: includes/class-rtd-admin.php:52
+msgid "Testimonial published."
+msgstr ""
+
+#: includes/class-rtd-admin.php:53
+msgid "Testimonial saved."
+msgstr ""
+
+#: includes/class-rtd-admin.php:54
+msgid "Testimonial submitted."
+msgstr ""
+
+#: includes/class-rtd-admin.php:55
+msgid "Testimonial scheduled."
+msgstr ""
+
+#: includes/class-rtd-admin.php:56
+msgid "Testimonial draft updated."
+msgstr ""
+
+#: includes/class-rtd-admin.php:77
+#: includes/class-rtd-block.php:72
+#: blocks/testimonial/index.js:147
+msgid "Testimonials"
+msgstr ""
+
+#: includes/class-rtd-admin.php:83
+#: includes/class-rtd-templates.php:235
+#: includes/class-rtd-templates.php:237
+#: includes/class-rtd-templates.php:242
+msgid "Templates"
+msgstr ""
+
+#: includes/class-rtd-assets.php:50
+msgid "Testimonial video"
+msgstr ""
+
+#: includes/class-rtd-assets.php:58
+#: includes/class-rtd-form.php:179
+msgid "The photo must be smaller than 3 MB."
+msgstr ""
+
+#: includes/class-rtd-assets.php:59
+msgid "Sending…"
+msgstr ""
+
+#: includes/class-rtd-assets.php:60
+msgid "Unexpected response. Please try again."
+msgstr ""
+
+#: includes/class-rtd-assets.php:61
+msgid "Thank you! Your testimonial has been submitted."
+msgstr ""
+
+#: includes/class-rtd-assets.php:62
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-rtd-assets.php:63
+msgid "Network error. Please check your connection and try again."
+msgstr ""
+
+#: includes/class-rtd-assets.php:256
+msgid "Copied!"
+msgstr ""
+
+#: includes/class-rtd-block.php:47
+#: includes/class-rtd-elementor-base.php:61
+#: blocks/testimonial/index.js:36
+msgid "Custom settings"
+msgstr ""
+
+#: includes/class-rtd-block.php:73
+msgid "Display client testimonials as a slider, carousel or grid."
+msgstr ""
+
+#: includes/class-rtd-cpt.php:42
+msgctxt "post type general name"
+msgid "Testimonials"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:43
+msgctxt "post type singular name"
+msgid "Testimonial"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:44
+msgctxt "admin menu"
+msgid "Testimonials"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:45
+msgctxt "add new on admin bar"
+msgid "Testimonial"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:46
+msgctxt "testimonial"
+msgid "Add New"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:47
+msgid "Add New Testimonial"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:48
+msgid "New Testimonial"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:49
+msgid "Edit Testimonial"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:50
+msgid "View Testimonial"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:51
+msgid "View Testimonials"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:52
+msgid "All Testimonials"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:53
+msgid "Search Testimonials"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:54
+msgid "No testimonials found."
+msgstr ""
+
+#: includes/class-rtd-cpt.php:55
+msgid "No testimonials found in Trash."
+msgstr ""
+
+#: includes/class-rtd-cpt.php:56
+msgid "Reviewer photo"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:57
+msgid "Set reviewer photo"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:58
+msgid "Remove reviewer photo"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:59
+msgid "Use as reviewer photo"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:60
+msgid "Testimonial archives"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:67
+msgid "Client testimonials."
+msgstr ""
+
+#: includes/class-rtd-cpt.php:95
+msgid "Testimonial Categories"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:96
+msgid "Testimonial Category"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:97
+msgid "Search Categories"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:98
+msgid "All Categories"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:99
+msgid "Parent Category"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:100
+msgid "Parent Category:"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:101
+msgid "Edit Category"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:102
+msgid "Update Category"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:103
+msgid "Add New Category"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:104
+msgid "New Category Name"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:105
+msgid "Categories"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:121
+msgid "Testimonial Tags"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:122
+msgid "Testimonial Tag"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:123
+msgid "Search Tags"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:124
+msgid "All Tags"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:125
+msgid "Edit Tag"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:126
+msgid "Update Tag"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:127
+msgid "Add New Tag"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:128
+msgid "New Tag Name"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:129
+msgid "Tags"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:152
+msgid "Client name (e.g. Jane Doe)"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:171
+msgid "Photo"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:175
+#: includes/class-rtd-elementor-base.php:198
+#: includes/class-rtd-template-metabox.php:108
+#: includes/helpers.php:62
+#: blocks/testimonial/index.js:31
+msgid "Rating"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:176
+#: includes/class-rtd-metabox.php:93
+#: templates/form.php:74
+msgid "Company"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:177
+#: includes/class-rtd-templates.php:584
+msgid "Video"
+msgstr ""
+
+#: includes/class-rtd-cpt.php:211
+msgid "Has video"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:107
+#: includes/class-rtd-templates.php:236
+#: blocks/testimonial/index.js:123
+msgid "Template"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:115
+msgid "Use a template"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:120
+msgid "Templates are managed under Testimonials → Templates. Choose \"Custom settings\" to configure this widget directly."
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:129
+#: includes/class-rtd-template-metabox.php:164
+msgid "Content"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:138
+#: includes/class-rtd-template-metabox.php:60
+#: includes/class-rtd-template-metabox.php:66
+#: includes/class-rtd-templates.php:581
+#: blocks/testimonial/index.js:49
+#: blocks/testimonial/index.js:121
+msgid "Layout"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:142
+#: includes/class-rtd-settings.php:56
+#: blocks/testimonial/index.js:19
+msgid "Slider"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:143
+#: blocks/testimonial/index.js:20
+msgid "Carousel"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:144
+#: includes/class-rtd-template-metabox.php:71
+#: blocks/testimonial/index.js:21
+msgid "Grid"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:145
+#: includes/class-rtd-template-metabox.php:72
+#: blocks/testimonial/index.js:22
+msgid "Masonry"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:146
+#: includes/class-rtd-template-metabox.php:73
+#: blocks/testimonial/index.js:23
+msgid "List"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:154
+#: includes/class-rtd-template-metabox.php:83
+#: blocks/testimonial/index.js:58
+msgid "Columns"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:168
+#: includes/class-rtd-template-metabox.php:92
+#: blocks/testimonial/index.js:68
+msgid "Number of testimonials"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:179
+#: includes/class-rtd-template-metabox.php:124
+#: templates/form.php:166
+msgid "Category"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:190
+#: includes/class-rtd-template-metabox.php:101
+#: includes/helpers.php:55
+#: blocks/testimonial/index.js:93
+msgid "Order by"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:194
+#: includes/class-rtd-template-metabox.php:104
+#: includes/helpers.php:58
+#: blocks/testimonial/index.js:27
+msgid "Manual order"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:195
+#: includes/class-rtd-template-metabox.php:105
+#: includes/helpers.php:59
+#: blocks/testimonial/index.js:28
+msgid "Date"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:196
+#: includes/class-rtd-template-metabox.php:106
+#: includes/helpers.php:60
+#: blocks/testimonial/index.js:29
+msgid "Title"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:197
+#: includes/class-rtd-template-metabox.php:107
+#: includes/helpers.php:61
+#: blocks/testimonial/index.js:30
+msgid "Random"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:206
+#: includes/class-rtd-template-metabox.php:114
+#: includes/helpers.php:68
+#: blocks/testimonial/index.js:101
+msgid "Order"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:210
+#: includes/class-rtd-template-metabox.php:118
+#: includes/helpers.php:72
+#: blocks/testimonial/index.js:104
+msgid "Descending"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:211
+#: includes/class-rtd-template-metabox.php:117
+#: includes/helpers.php:71
+#: blocks/testimonial/index.js:105
+msgid "Ascending"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:219
+#: includes/class-rtd-template-metabox.php:169
+#: blocks/testimonial/index.js:77
+msgid "Heading"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:222
+#: includes/class-rtd-template-metabox.php:170
+#: blocks/testimonial/index.js:79
+msgid "Leave empty for no heading."
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:229
+#: includes/helpers.php:243
+msgid "Show star rating"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:239
+msgid "Show avatar"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:249
+msgid "Show date"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:260
+#: includes/class-rtd-metabox.php:238
+msgid "Style"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:267
+#: includes/helpers.php:190
+msgid "Accent colour"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:271
+#: includes/helpers.php:211
+msgid "Star colour"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:275
+#: includes/helpers.php:197
+msgid "Card background"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:279
+msgid "Text colour"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:283
+#: includes/class-rtd-metabox.php:245
+msgid "Name colour"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:316
+msgid "Card radius"
+msgstr ""
+
+#: includes/class-rtd-elementor-base.php:335
+msgid "Testimonial text"
+msgstr ""
+
+#: includes/class-rtd-elementor-video-widget.php:33
+msgid "Video Testimonials (Wbee)"
+msgstr ""
+
+#: includes/class-rtd-elementor-widget.php:33
+msgid "Testimonials (Wbee)"
+msgstr ""
+
+#: includes/class-rtd-elementor.php:41
+msgid "RTD Testimonials"
+msgstr ""
+
+#. translators: 1: average rating, 2: number of reviews.
+#: includes/class-rtd-floating.php:162
+#, php-format
+msgid "Average rating %1$s out of 5 from %2$s review"
+msgid_plural "Average rating %1$s out of 5 from %2$s reviews"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of reviews.
+#: includes/class-rtd-floating.php:187
+#, php-format
+msgid "%s review"
+msgid_plural "%s reviews"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-rtd-form.php:39
+msgid "Share your experience"
+msgstr ""
+
+#: includes/class-rtd-form.php:40
+msgid "Submit testimonial"
+msgstr ""
+
+#: includes/class-rtd-form.php:93
+msgid "Your session has expired. Please reload the page and try again."
+msgstr ""
+
+#: includes/class-rtd-form.php:104
+msgid "Please take a moment to complete the form."
+msgstr ""
+
+#: includes/class-rtd-form.php:110
+msgid "You have already submitted a testimonial. Please wait a minute before trying again."
+msgstr ""
+
+#: includes/class-rtd-form.php:128
+msgid "Please fill in your name, email and testimonial."
+msgstr ""
+
+#: includes/class-rtd-form.php:133
+msgid "One of the fields is too long. Please shorten it and try again."
+msgstr ""
+
+#: includes/class-rtd-form.php:137
+msgid "One of the URLs is too long. Please use a shorter link."
+msgstr ""
+
+#: includes/class-rtd-form.php:141
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/class-rtd-form.php:145
+msgid "Please enter a valid website URL."
+msgstr ""
+
+#: includes/class-rtd-form.php:149
+msgid "Please enter a valid video URL."
+msgstr ""
+
+#: includes/class-rtd-form.php:153
+msgid "Please choose a star rating."
+msgstr ""
+
+#: includes/class-rtd-form.php:157
+msgid "Please agree to the testimonial being published."
+msgstr ""
+
+#: includes/class-rtd-form.php:163
+msgid "Please write at least 10 characters."
+msgstr ""
+
+#: includes/class-rtd-form.php:167
+msgid "Your testimonial is too long. Please keep it under 5000 characters."
+msgstr ""
+
+#: includes/class-rtd-form.php:175
+#: includes/class-rtd-form.php:243
+msgid "The photo could not be uploaded. Please try again."
+msgstr ""
+
+#: includes/class-rtd-form.php:185
+msgid "Please upload a JPG, PNG or WebP image."
+msgstr ""
+
+#: includes/class-rtd-form.php:201
+msgid "Your testimonial could not be saved. Please try again."
+msgstr ""
+
+#. translators: %s: reviewer name.
+#: includes/class-rtd-form.php:275
+#, php-format
+msgid "New testimonial from %s"
+msgstr ""
+
+#: includes/class-rtd-form.php:280
+msgid "A new testimonial is waiting for review."
+msgstr ""
+
+#. translators: %s: reviewer name.
+#: includes/class-rtd-form.php:282
+#, php-format
+msgid "Name: %s"
+msgstr ""
+
+#. translators: %s: reviewer email.
+#: includes/class-rtd-form.php:283
+#, php-format
+msgid "Email: %s"
+msgstr ""
+
+#. translators: %d: rating.
+#: includes/class-rtd-form.php:284
+#, php-format
+msgid "Rating: %d/5"
+msgstr ""
+
+#: includes/class-rtd-form.php:288
+msgid "Review it:"
+msgstr ""
+
+#: includes/class-rtd-form.php:305
+msgid "Thank you! Your testimonial has been submitted and is awaiting review."
+msgstr ""
+
+#: includes/class-rtd-meta-fields.php:318
+#: includes/class-rtd-meta-fields.php:320
+msgid "Choose image"
+msgstr ""
+
+#: includes/class-rtd-meta-fields.php:319
+msgid "Use image"
+msgstr ""
+
+#: includes/class-rtd-meta-fields.php:321
+msgid "Remove"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:38
+msgid "Testimonial details"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:68
+#: includes/class-rtd-settings.php:55
+msgid "General"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:73
+msgid "Client name"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:74
+msgid "Leave empty to use the post title."
+msgstr ""
+
+#: includes/class-rtd-metabox.php:76
+msgid "Jane Doe"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:83
+#: templates/form.php:62
+msgid "Designation"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:84
+msgid "Job title or role, e.g. \"CEO, Acme Ltd\"."
+msgstr ""
+
+#: includes/class-rtd-metabox.php:86
+msgid "CEO, Acme Ltd"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:101
+#: includes/class-rtd-template-metabox.php:216
+msgid "Company logo"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:102
+msgid "Optional. Shown next to the reviewer details."
+msgstr ""
+
+#: includes/class-rtd-metabox.php:104
+msgid "Choose company logo"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:105
+msgid "Use logo"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:106
+msgid "Choose logo"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:113
+#: templates/form.php:86
+#: templates/form.php:195
+msgid "Website"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:122
+msgid "Email (private)"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:123
+msgid "Never shown on the front end. Useful for your records."
+msgstr ""
+
+#: includes/class-rtd-metabox.php:129
+msgid "Links & Social"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:132
+msgid "LinkedIn URL"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:133
+msgid "Facebook URL"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:134
+msgid "X / Twitter URL"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:135
+msgid "Instagram URL"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:149
+msgid "Review"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:154
+#: includes/class-rtd-template-metabox.php:212
+msgid "Star rating"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:156
+msgid "No rating"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:158
+#: includes/class-rtd-template-metabox.php:135
+msgid "5 stars"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:159
+msgid "4 stars"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:160
+msgid "3 stars"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:161
+msgid "2 stars"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:162
+msgid "1 star"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:170
+#: includes/class-rtd-template-metabox.php:219
+msgid "Date of experience"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:178
+msgid "Featured"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:180
+msgid "Pin this testimonial to the top of listings."
+msgstr ""
+
+#: includes/class-rtd-metabox.php:184
+msgid "Video testimonial"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:189
+msgid "Video source"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:192
+msgid "Detect automatically"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:193
+msgid "YouTube"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:194
+msgid "Vimeo"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:195
+msgid "Self-hosted file (MP4/WebM)"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:203
+msgid "Video URL"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:204
+msgid "YouTube, Vimeo or a media library file URL."
+msgstr ""
+
+#: includes/class-rtd-metabox.php:213
+msgid "Video poster"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:214
+msgid "Optional cover image. YouTube thumbnails are used automatically."
+msgstr ""
+
+#: includes/class-rtd-metabox.php:216
+msgid "Choose video poster"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:217
+msgid "Use poster"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:218
+msgid "Choose poster"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:223
+msgid "Product"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:228
+#: includes/class-rtd-template-metabox.php:220
+msgid "Linked product"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:229
+msgid "Links the testimonial to a WooCommerce product."
+msgstr ""
+
+#: includes/class-rtd-metabox.php:231
+msgid "None"
+msgstr ""
+
+#: includes/class-rtd-metabox.php:239
+msgid "Leave empty to use the colours from the plugin settings."
+msgstr ""
+
+#: includes/class-rtd-metabox.php:253
+msgid "Designation colour"
+msgstr ""
+
+#: includes/class-rtd-renderer.php:456
+msgid "Previous testimonial"
+msgstr ""
+
+#: includes/class-rtd-renderer.php:457
+msgid "Next testimonial"
+msgstr ""
+
+#: includes/class-rtd-settings.php:40
+#: includes/class-rtd-settings.php:125
+msgid "Testimonial Settings"
+msgstr ""
+
+#: includes/class-rtd-settings.php:41
+#: includes/class-rtd-settings.php:178
+msgid "Settings"
+msgstr ""
+
+#: includes/class-rtd-settings.php:57
+msgid "Appearance"
+msgstr ""
+
+#: includes/class-rtd-settings.php:58
+#: includes/class-rtd-template-metabox.php:206
+msgid "Display"
+msgstr ""
+
+#: includes/class-rtd-settings.php:59
+#: includes/class-rtd-template-metabox.php:328
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-rtd-settings.php:129
+msgid "Settings sections"
+msgstr ""
+
+#: includes/class-rtd-settings.php:142
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-rtd-settings.php:147
+msgid "How to display testimonials"
+msgstr ""
+
+#: includes/class-rtd-settings.php:148
+msgid "Paste a shortcode into a page, post, widget or Elementor widget:"
+msgstr ""
+
+#: includes/class-rtd-settings.php:149
+msgid "uses the settings above."
+msgstr ""
+
+#: includes/class-rtd-settings.php:150
+msgid "grid of six testimonials."
+msgstr ""
+
+#: includes/class-rtd-settings.php:151
+msgid "random carousel from one category."
+msgstr ""
+
+#: includes/class-rtd-settings.php:152
+msgid "average rating and total count."
+msgstr ""
+
+#: includes/class-rtd-settings.php:153
+msgid "To show the average rating in a fixed corner badge on any page, enable \"Show floating average rating\" on the Display tab and choose the position and pixel offsets."
+msgstr ""
+
+#: includes/class-rtd-settings.php:154
+msgid "front-end review submission form. New submissions are saved as Pending."
+msgstr ""
+
+#: includes/class-rtd-settings.php:155
+msgid "The woodebee_testimonial_* shortcodes also work as aliases."
+msgstr ""
+
+#: includes/class-rtd-settings.php:156
+msgid "You can also use the \"Testimonials\" block in the editor or the \"Testimonials (RTD)\" widget in Elementor."
+msgstr ""
+
+#: includes/class-rtd-settings.php:290
+msgid "Enabled"
+msgstr ""
+
+#: includes/class-rtd-shortcodes.php:129
+msgid "out of 5"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:38
+msgid "Template settings"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:53
+msgid "Yes"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:54
+msgid "No"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:61
+msgid "Choose how this template displays testimonials."
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:69
+msgid "Slider (one at a time)"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:70
+msgid "Carousel (multiple at a time)"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:84
+msgid "Grid and masonry layouts only."
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:93
+msgid "Use -1 for all."
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:126
+msgid "All categories"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:131
+msgid "Minimum rating"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:134
+msgid "Any rating"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:136
+msgid "4 stars or more"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:137
+msgid "3 stars or more"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:143
+msgid "Featured testimonials"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:146
+#: includes/class-rtd-template-metabox.php:157
+msgid "All testimonials"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:147
+msgid "Featured only"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:148
+msgid "Exclude featured"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:154
+msgid "Video testimonials"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:158
+msgid "With a video only"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:159
+msgid "Without a video"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:175
+#: includes/helpers.php:34
+msgid "Heading tag"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:181
+#: includes/helpers.php:40
+msgid "Paragraph"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:187
+#: includes/helpers.php:78
+msgid "Excerpt length (words)"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:188
+#: includes/helpers.php:79
+msgid "0 shows the full testimonial."
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:196
+#: includes/helpers.php:179
+msgid "Card theme"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:199
+#: includes/helpers.php:182
+#: includes/helpers.php:353
+msgid "Light"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:200
+#: includes/helpers.php:183
+#: includes/helpers.php:354
+msgid "Dark"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:201
+#: includes/helpers.php:184
+msgid "Plain (inherit theme)"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:207
+msgid "Show or hide individual card elements."
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:213
+msgid "Avatar / photo"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:214
+msgid "Quote icon"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:215
+msgid "Company name"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:217
+msgid "Social links"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:218
+msgid "Reviewer website"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:235
+msgid "Slider & Carousel"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:236
+msgid "Used by the slider and carousel layouts."
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:243
+#: includes/helpers.php:97
+msgid "Autoplay"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:252
+#: includes/helpers.php:103
+msgid "Autoplay delay (ms)"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:262
+#: includes/helpers.php:111
+msgid "Transition speed (ms)"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:270
+#: includes/helpers.php:119
+msgid "Infinite loop"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:271
+#: includes/helpers.php:125
+msgid "Pause on hover"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:272
+msgid "Arrows"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:273
+msgid "Pagination dots"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:289
+#: includes/helpers.php:143
+msgid "Slides per view: desktop"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:295
+#: includes/helpers.php:151
+msgid "Slides per view: tablet"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:301
+#: includes/helpers.php:159
+msgid "Slides per view: mobile"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:307
+#: includes/helpers.php:167
+msgid "Space between slides (px)"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:334
+msgid "Output Review schema"
+msgstr ""
+
+#: includes/class-rtd-template-metabox.php:342
+msgid "Extra CSS class"
+msgstr ""
+
+#: includes/class-rtd-templates.php:134
+msgid "Homepage Slider"
+msgstr ""
+
+#: includes/class-rtd-templates.php:135
+msgid "Three-up carousel of testimonials without video, with autoplay and arrows."
+msgstr ""
+
+#: includes/class-rtd-templates.php:143
+msgid "What our clients say"
+msgstr ""
+
+#: includes/class-rtd-templates.php:151
+msgid "Trust Grid"
+msgstr ""
+
+#: includes/class-rtd-templates.php:152
+msgid "Three-column grid of six testimonials with ratings and company logos."
+msgstr ""
+
+#: includes/class-rtd-templates.php:160
+msgid "Trusted by teams like yours"
+msgstr ""
+
+#: includes/class-rtd-templates.php:165
+msgid "Video Stories"
+msgstr ""
+
+#: includes/class-rtd-templates.php:166
+msgid "Dark three-up carousel of six testimonials that only shows video reviews."
+msgstr ""
+
+#: includes/class-rtd-templates.php:175
+msgid "Hear it from our clients"
+msgstr ""
+
+#: includes/class-rtd-templates.php:180
+msgid "Compact List"
+msgstr ""
+
+#: includes/class-rtd-templates.php:181
+msgid "Stacked list with short excerpts and a \"Read more\" link."
+msgstr ""
+
+#: includes/class-rtd-templates.php:189
+msgid "Recent feedback"
+msgstr ""
+
+#: includes/class-rtd-templates.php:194
+msgid "Masonry Wall"
+msgstr ""
+
+#: includes/class-rtd-templates.php:195
+msgid "Three-column masonry wall with the plain card style."
+msgstr ""
+
+#: includes/class-rtd-templates.php:203
+msgid "Client stories"
+msgstr ""
+
+#: includes/class-rtd-templates.php:208
+msgid "Featured Spotlight"
+msgstr ""
+
+#: includes/class-rtd-templates.php:209
+msgid "Two-up carousel of featured testimonials rated four stars or more."
+msgstr ""
+
+#: includes/class-rtd-templates.php:218
+msgid "Our favourite reviews"
+msgstr ""
+
+#: includes/class-rtd-templates.php:238
+msgid "Add New"
+msgstr ""
+
+#: includes/class-rtd-templates.php:239
+msgid "Add New Template"
+msgstr ""
+
+#: includes/class-rtd-templates.php:240
+msgid "Edit Template"
+msgstr ""
+
+#: includes/class-rtd-templates.php:241
+msgid "New Template"
+msgstr ""
+
+#: includes/class-rtd-templates.php:243
+msgid "Search Templates"
+msgstr ""
+
+#: includes/class-rtd-templates.php:244
+msgid "No templates found."
+msgstr ""
+
+#: includes/class-rtd-templates.php:245
+msgid "No templates found in Trash."
+msgstr ""
+
+#. translators: %d: number of templates.
+#: includes/class-rtd-templates.php:559
+#, php-format
+msgid "%d default testimonial template is ready."
+msgid_plural "%d default testimonial templates are ready."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-rtd-templates.php:564
+msgid "View templates"
+msgstr ""
+
+#: includes/class-rtd-templates.php:582
+#: includes/class-rtd-templates.php:742
+msgid "Shortcode"
+msgstr ""
+
+#: includes/class-rtd-templates.php:583
+msgid "Items"
+msgstr ""
+
+#: includes/class-rtd-templates.php:619
+#: includes/class-rtd-templates.php:745
+msgid "Copy"
+msgstr ""
+
+#: includes/class-rtd-templates.php:624
+#: includes/class-rtd-templates.php:635
+msgid "All"
+msgstr ""
+
+#: includes/class-rtd-templates.php:631
+msgid "Video only"
+msgstr ""
+
+#: includes/class-rtd-templates.php:633
+msgid "Exclude video"
+msgstr ""
+
+#: includes/class-rtd-templates.php:661
+msgid "Duplicate"
+msgstr ""
+
+#: includes/class-rtd-templates.php:676
+#: includes/class-rtd-templates.php:688
+msgid "Invalid template."
+msgstr ""
+
+#: includes/class-rtd-templates.php:682
+msgid "You are not allowed to duplicate this template."
+msgstr ""
+
+#. translators: %s: template name.
+#: includes/class-rtd-templates.php:695
+#, php-format
+msgid "%s (Copy)"
+msgstr ""
+
+#: includes/class-rtd-templates.php:703
+msgid "The template could not be duplicated."
+msgstr ""
+
+#: includes/class-rtd-templates.php:747
+msgid "Paste it into any page, post, widget or Elementor widget."
+msgstr ""
+
+#: includes/class-rtd-templates.php:761
+msgid "Template name (e.g. Homepage Slider)"
+msgstr ""
+
+#: includes/class-rtd-templates.php:782
+#: includes/class-rtd-templates.php:785
+msgid "Template updated."
+msgstr ""
+
+#: includes/class-rtd-templates.php:786
+msgid "Template restored from revision."
+msgstr ""
+
+#: includes/class-rtd-templates.php:787
+msgid "Template published."
+msgstr ""
+
+#: includes/class-rtd-templates.php:788
+msgid "Template saved."
+msgstr ""
+
+#: includes/class-rtd-templates.php:789
+msgid "Template submitted."
+msgstr ""
+
+#: includes/class-rtd-templates.php:790
+msgid "Template scheduled."
+msgstr ""
+
+#: includes/class-rtd-templates.php:791
+msgid "Template draft updated."
+msgstr ""
+
+#: includes/helpers.php:27
+msgid "Default heading"
+msgstr ""
+
+#: includes/helpers.php:28
+msgid "Shown above the testimonials. Leave empty for no heading."
+msgstr ""
+
+#: includes/helpers.php:29
+msgid "What Our Clients Say"
+msgstr ""
+
+#: includes/helpers.php:46
+msgid "Testimonials per view"
+msgstr ""
+
+#: includes/helpers.php:47
+msgid "Use 0 or -1 for unlimited."
+msgstr ""
+
+#: includes/helpers.php:87
+msgid "Open links in a new tab"
+msgstr ""
+
+#: includes/helpers.php:131
+msgid "Show arrows"
+msgstr ""
+
+#: includes/helpers.php:137
+msgid "Show pagination dots"
+msgstr ""
+
+#: includes/helpers.php:191
+msgid "Stars, links and buttons."
+msgstr ""
+
+#: includes/helpers.php:203
+msgid "Card corner radius (px)"
+msgstr ""
+
+#: includes/helpers.php:217
+msgid "Quote icon colour"
+msgstr ""
+
+#: includes/helpers.php:223
+msgid "Testimonial font size (px)"
+msgstr ""
+
+#: includes/helpers.php:231
+msgid "Avatar size (px)"
+msgstr ""
+
+#: includes/helpers.php:249
+msgid "Show avatar / photo"
+msgstr ""
+
+#: includes/helpers.php:255
+msgid "Show quote icon"
+msgstr ""
+
+#: includes/helpers.php:261
+msgid "Show company name"
+msgstr ""
+
+#: includes/helpers.php:267
+msgid "Show company logo"
+msgstr ""
+
+#: includes/helpers.php:273
+msgid "Show social links"
+msgstr ""
+
+#: includes/helpers.php:279
+msgid "Show reviewer website"
+msgstr ""
+
+#: includes/helpers.php:285
+msgid "Show date of experience"
+msgstr ""
+
+#: includes/helpers.php:291
+msgid "Show linked WooCommerce product"
+msgstr ""
+
+#: includes/helpers.php:301
+msgid "Show floating average rating"
+msgstr ""
+
+#: includes/helpers.php:302
+msgid "Adds a small badge with the average star rating and review count to the corner of the screen. It is shown on the pages selected below."
+msgstr ""
+
+#: includes/helpers.php:308
+msgid "Floating badge position"
+msgstr ""
+
+#: includes/helpers.php:309
+msgid "Choose which corner of the screen the badge is fixed to."
+msgstr ""
+
+#: includes/helpers.php:312
+msgid "Bottom right"
+msgstr ""
+
+#: includes/helpers.php:313
+msgid "Bottom left"
+msgstr ""
+
+#: includes/helpers.php:314
+msgid "Top right"
+msgstr ""
+
+#: includes/helpers.php:315
+msgid "Top left"
+msgstr ""
+
+#: includes/helpers.php:321
+msgid "Distance from the vertical edge (px)"
+msgstr ""
+
+#: includes/helpers.php:322
+msgid "Distance from the bottom for bottom positions, or from the top for top positions."
+msgstr ""
+
+#: includes/helpers.php:330
+msgid "Distance from the horizontal edge (px)"
+msgstr ""
+
+#: includes/helpers.php:331
+msgid "Distance from the left or right edge, depending on the position."
+msgstr ""
+
+#: includes/helpers.php:339
+msgid "Show the floating badge on"
+msgstr ""
+
+#: includes/helpers.php:342
+msgid "Entire site"
+msgstr ""
+
+#: includes/helpers.php:343
+msgid "Front page only"
+msgstr ""
+
+#: includes/helpers.php:344
+msgid "All pages except the front page"
+msgstr ""
+
+#: includes/helpers.php:350
+msgid "Floating badge style"
+msgstr ""
+
+#: includes/helpers.php:360
+msgid "Show review count in the floating badge"
+msgstr ""
+
+#: includes/helpers.php:370
+msgid "Output Review schema (JSON-LD)"
+msgstr ""
+
+#: includes/helpers.php:371
+msgid "Adds structured data so search engines can show star ratings."
+msgstr ""
+
+#: includes/helpers.php:377
+msgid "Reviewed organisation name"
+msgstr ""
+
+#: includes/helpers.php:378
+msgid "Used in the schema markup. Defaults to the site name."
+msgstr ""
+
+#: includes/helpers.php:384
+msgid "Reviewed organisation URL"
+msgstr ""
+
+#: includes/helpers.php:390
+msgid "Load Font Awesome"
+msgstr ""
+
+#: includes/helpers.php:391
+msgid "Disable if your theme already loads Font Awesome 6/7."
+msgstr ""
+
+#: includes/helpers.php:397
+msgid "Custom CSS"
+msgstr ""
+
+#: includes/helpers.php:398
+msgid "Loaded after the plugin styles. Do not include <style> tags."
+msgstr ""
+
+#: includes/helpers.php:404
+msgid "Delete all data on uninstall"
+msgstr ""
+
+#: includes/helpers.php:405
+msgid "Removes testimonials, settings and taxonomy terms when the plugin is deleted."
+msgstr ""
+
+#. translators: %s: rating value.
+#: includes/helpers.php:599
+#, php-format
+msgid "Rated %s out of 5"
+msgstr ""
+
+#: includes/helpers.php:777
+msgid "LinkedIn"
+msgstr ""
+
+#: includes/helpers.php:781
+msgid "Facebook"
+msgstr ""
+
+#: includes/helpers.php:785
+msgid "X"
+msgstr ""
+
+#: includes/helpers.php:789
+msgid "Instagram"
+msgstr ""
+
+#: templates/card.php:18
+msgid "Anonymous"
+msgstr ""
+
+#. translators: %s: reviewer name.
+#: templates/card.php:40
+#, php-format
+msgid "Play the video testimonial from %s"
+msgstr ""
+
+#: templates/card.php:79
+msgid "Read more"
+msgstr ""
+
+#. translators: %s: reviewer name.
+#: templates/card.php:80
+#, php-format
+msgid "about %s"
+msgstr ""
+
+#: templates/form.php:32
+msgid "Your name"
+msgstr ""
+
+#: templates/form.php:47
+msgid "Email"
+msgstr ""
+
+#: templates/form.php:58
+msgid "Never shown publicly."
+msgstr ""
+
+#: templates/form.php:98
+msgid "Your rating"
+msgstr ""
+
+#. translators: %d: number of stars.
+#: templates/form.php:114
+#, php-format
+msgid "%d star"
+msgid_plural "%d stars"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/form.php:127
+msgid "Your testimonial"
+msgstr ""
+
+#: templates/form.php:140
+msgid "Video testimonial URL (optional)"
+msgstr ""
+
+#: templates/form.php:147
+msgid "YouTube, Vimeo or a direct MP4 link."
+msgstr ""
+
+#: templates/form.php:153
+msgid "Your photo (optional)"
+msgstr ""
+
+#: templates/form.php:160
+msgid "JPG, PNG or WebP, up to 3 MB."
+msgstr ""
+
+#: templates/form.php:168
+msgid "Choose a category"
+msgstr ""
+
+#: templates/form.php:183
+msgid "I agree that my testimonial may be published on this website."
+msgstr ""
+
+#: templates/form.php:186
+msgid "Privacy policy"
+msgstr ""
+
+#: blocks/testimonial/index.js:85
+msgid "Category slugs"
+msgstr ""
+
+#: blocks/testimonial/index.js:87
+msgid "Comma separated. Leave empty for all."
+msgstr ""
+
+#: blocks/testimonial/index.js:134
+msgid "Layout and display options are controlled by the selected template."
+msgstr ""

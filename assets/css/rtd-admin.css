@@ -1,0 +1,173 @@
+/**
+ * RTD Client Testimonial — admin styles.
+ */
+
+.rtd-settings-wrap .nav-tab-wrapper {
+	margin-bottom: 20px;
+}
+
+.rtd-settings-form {
+	max-width: 980px;
+	padding: 4px 24px 8px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+}
+
+.rtd-settings-form .form-table th {
+	width: 240px;
+	font-weight: 600;
+}
+
+.rtd-settings-form .form-table td {
+	padding-bottom: 18px;
+}
+
+.rtd-settings-form input[type="color"] {
+	width: 48px;
+	height: 32px;
+	padding: 2px;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	background: #fff;
+	vertical-align: middle;
+	cursor: pointer;
+}
+
+.rtd-settings-form input[type="color"] + code {
+	margin-left: 6px;
+	font-size: 12px;
+	color: #50575e;
+}
+
+.rtd-settings-form textarea.code {
+	font-family: Consolas, Monaco, monospace;
+	font-size: 13px;
+}
+
+.rtd-help {
+	max-width: 980px;
+	margin-top: 28px;
+	padding: 4px 24px 20px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+}
+
+.rtd-help h2 {
+	font-size: 16px;
+	margin-bottom: 8px;
+}
+
+.rtd-help code {
+	background: #fff;
+}
+
+/* -------------------------------------------------------------------------
+ * Native meta boxes
+ * ---------------------------------------------------------------------- */
+
+.rtd-metabox .rtd-field {
+	margin: 0 0 18px;
+}
+
+.rtd-metabox .rtd-field__label {
+	display: block;
+	margin-bottom: 6px;
+	font-weight: 600;
+}
+
+.rtd-metabox .rtd-field__control input[type="text"],
+.rtd-metabox .rtd-field__control input[type="url"],
+.rtd-metabox .rtd-field__control input[type="email"],
+.rtd-metabox .rtd-field__control input[type="number"],
+.rtd-metabox .rtd-field__control input[type="date"],
+.rtd-metabox .rtd-field__control select {
+	width: 100%;
+	max-width: 480px;
+}
+
+.rtd-metabox .rtd-field__control input.rtd-color-field {
+	max-width: 120px;
+}
+
+.rtd-metabox .rtd-field--section {
+	margin-top: 24px;
+	padding-bottom: 6px;
+	border-bottom: 1px solid #e5e5e5;
+}
+
+.rtd-metabox .rtd-field--section:first-child {
+	margin-top: 0;
+}
+
+.rtd-metabox .rtd-field--section h3 {
+	margin: 0;
+	font-size: 14px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #1d2327;
+}
+
+.rtd-metabox .rtd-field--section p {
+	margin: 6px 0 0;
+}
+
+.rtd-metabox .rtd-field--layout .rtd-field__control {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 16px;
+}
+
+.rtd-metabox .rtd-field--layout select {
+	min-width: 240px;
+}
+
+.rtd-metabox .rtd-media-field {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+}
+
+.rtd-metabox .rtd-media-preview {
+	display: block;
+	width: 120px;
+	max-height: 90px;
+	object-fit: contain;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+}
+
+.rtd-metabox .rtd-media-remove {
+	color: #b32d2e;
+}
+
+.rtd-metabox .rtd-checkbox {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+/* Template layout preview. */
+.rtd-layout-preview {
+	display: block;
+	width: 160px;
+	height: 104px;
+	object-fit: contain;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+}
+
+/* Admin list table. */
+.post-type-testimonial .column-rtd_photo {
+	width: 60px;
+}
+
+.post-type-testimonial .column-rtd_rating,
+.post-type-testimonial .column-rtd_video {
+	width: 90px;
+}

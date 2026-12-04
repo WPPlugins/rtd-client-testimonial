@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-labelledby="rtd-grid-title">
+	<title id="rtd-grid-title">Grid layout: testimonials in equal columns</title>
+	<rect width="400" height="260" rx="10" fill="#f6f7f7"/>
+	<g>
+		<rect x="26" y="30" width="108" height="94" rx="7" fill="#ffffff" stroke="#dcdcde"/>
+		<rect x="40" y="44" width="60" height="6" rx="3" fill="#c7d2e0"/>
+		<rect x="40" y="58" width="80" height="5" rx="2.5" fill="#e2e8f0"/>
+		<rect x="40" y="70" width="66" height="5" rx="2.5" fill="#e2e8f0"/>
+		<circle cx="46" cy="100" r="9" fill="#dbeafe"/>
+		<rect x="62" y="98" width="38" height="4" rx="2" fill="#e2e8f0"/>
+		<g fill="#2271b1">
+			<rect x="40" y="86" width="4" height="4" rx="1"/>
+			<rect x="48" y="86" width="4" height="4" rx="1"/>
+			<rect x="56" y="86" width="4" height="4" rx="1"/>
+			<rect x="64" y="86" width="4" height="4" rx="1"/>
+			<rect x="72" y="86" width="4" height="4" rx="1"/>
+		</g>
+	</g>
+	<g>
+		<rect x="146" y="30" width="108" height="94" rx="7" fill="#ffffff" stroke="#dcdcde"/>
+		<rect x="160" y="44" width="60" height="6" rx="3" fill="#c7d2e0"/>
+		<rect x="160" y="58" width="80" height="5" rx="2.5" fill="#e2e8f0"/>
+		<rect x="160" y="70" width="66" height="5" rx="2.5" fill="#e2e8f0"/>
+		<circle cx="166" cy="100" r="9" fill="#dbeafe"/>
+		<rect x="182" y="98" width="38" height="4" rx="2" fill="#e2e8f0"/>
+		<g fill="#2271b1">
+			<rect x="160" y="86" width="4" height="4" rx="1"/>
+			<rect x="168" y="86" width="4" height="4" rx="1"/>
+			<rect x="176" y="86" width="4" height="4" rx="1"/>
+			<rect x="184" y="86" width="4" height="4" rx="1"/>
+			<rect x="192" y="86" width="4" height="4" rx="1"/>
+		</g>
+	</g>
+	<g>
+		<rect x="266" y="30" width="108" height="94" rx="7" fill="#ffffff" stroke="#dcdcde"/>
+		<rect x="280" y="44" width="60" height="6" rx="3" fill="#c7d2e0"/>
+		<rect x="280" y="58" width="80" height="5" rx="2.5" fill="#e2e8f0"/>
+		<rect x="280" y="70" width="66" height="5" rx="2.5" fill="#e2e8f0"/>
+		<circle cx="286" cy="100" r="9" fill="#dbeafe"/>
+		<rect x="302" y="98" width="38" height="4" rx="2" fill="#e2e8f0"/>
+		<g fill="#2271b1">
+			<rect x="280" y="86" width="4" height="4" rx="1"/>
+			<rect x="288" y="86" width="4" height="4" rx="1"/>
+			<rect x="296" y="86" width="4" height="4" rx="1"/>
+			<rect x="304" y="86" width="4" height="4" rx="1"/>
+			<rect x="312" y="86" width="4" height="4" rx="1"/>
+		</g>
+	</g>
+	<g opacity="0.65">
+		<rect x="26" y="136" width="108" height="94" rx="7" fill="#ffffff" stroke="#dcdcde"/>
+		<rect x="40" y="150" width="60" height="6" rx="3" fill="#c7d2e0"/>
+		<rect x="40" y="164" width="80" height="5" rx="2.5" fill="#e2e8f0"/>
+		<rect x="40" y="176" width="66" height="5" rx="2.5" fill="#e2e8f0"/>
+		<circle cx="46" cy="206" r="9" fill="#dbeafe"/>
+	</g>
+	<g opacity="0.65">
+		<rect x="146" y="136" width="108" height="94" rx="7" fill="#ffffff" stroke="#dcdcde"/>
+		<rect x="160" y="150" width="60" height="6" rx="3" fill="#c7d2e0"/>
+		<rect x="160" y="164" width="80" height="5" rx="2.5" fill="#e2e8f0"/>
+		<rect x="160" y="176" width="66" height="5" rx="2.5" fill="#e2e8f0"/>
+		<circle cx="166" cy="206" r="9" fill="#dbeafe"/>
+	</g>
+	<g opacity="0.65">
+		<rect x="266" y="136" width="108" height="94" rx="7" fill="#ffffff" stroke="#dcdcde"/>
+		<rect x="280" y="150" width="60" height="6" rx="3" fill="#c7d2e0"/>
+		<rect x="280" y="164" width="80" height="5" rx="2.5" fill="#e2e8f0"/>
+		<rect x="280" y="176" width="66" height="5" rx="2.5" fill="#e2e8f0"/>
+		<circle cx="286" cy="206" r="9" fill="#dbeafe"/>
+	</g>
+</svg>
